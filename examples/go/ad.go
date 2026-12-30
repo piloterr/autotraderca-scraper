@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.autotrader.ca/offers/subaru-wrx-2017-subaru-wrx-awd-2-0l-turbocharged-boxer-engine-pure-driving-thrill-gasoline-grey-cat_ma67gr202628va3799mt14974-675f890e-065b-4135-9899-e2e0991a6fa1")
+	params.Set("query", "https://www.autotrader.ca/offers/toyota-rav4-xle-awd-fully-certified-with-warranty-gasoline-blue-cat_ma70gr201439va3714tr11876-6be7d3d5-d41f-499b-9249-ee12bc95915c")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/autotraderca/ad?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
